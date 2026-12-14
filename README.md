@@ -4,7 +4,7 @@ A mini-SaaS for Belgian insurance brokers: they manage clients, contracts, renew
 
 [![CI](https://github.com/DonkeyhTv/brokerdesk/actions/workflows/ci.yml/badge.svg)](https://github.com/DonkeyhTv/brokerdesk/actions/workflows/ci.yml)
 
-**Live demo, one-click accounts, no sign-up:** [back office](https://brokerdesk.steve-amissi.be) · [client portal](https://portail.brokerdesk.steve-amissi.be) · [API documentation](https://brokerdesk.steve-amissi.be/docs/api)
+**Live demo, one-click accounts, no sign-up:** [back office](https://brokerdesk.steve-amissi.be) · [client portal](https://portail-brokerdesk.steve-amissi.be) · [API documentation](https://brokerdesk.steve-amissi.be/docs/api)
 
 ![A tour of the broker back office and the client portal](docs/demo.gif)
 
@@ -22,8 +22,8 @@ No installation needed. The login pages offer these accounts in one click:
 | --- | --- | --- | --- |
 | Brokerage admin | [Back office](https://brokerdesk.steve-amissi.be) | `admin@example.be` | `password` |
 | Broker | [Back office](https://brokerdesk.steve-amissi.be) | `broker@example.be` | `password` |
-| Individual client | [Client portal](https://portail.brokerdesk.steve-amissi.be) | `client@example.be` | `password` |
-| Company client | [Client portal](https://portail.brokerdesk.steve-amissi.be) | `company@example.be` | `password` |
+| Individual client | [Client portal](https://portail-brokerdesk.steve-amissi.be) | `client@example.be` | `password` |
+| Company client | [Client portal](https://portail-brokerdesk.steve-amissi.be) | `company@example.be` | `password` |
 
 The admin sees the whole brokerage, the broker only their own portfolio, and each client only their own contracts. Feel free to create, edit or delete anything: all data is reset every night. The [API documentation](https://brokerdesk.steve-amissi.be/docs/api) is public too.
 
